@@ -1,0 +1,24 @@
+---------------------------------------------------
+Here are the ownership and the certification details
+of the vishal_tictactoe 1.0
+---------------------------------------------------
+
+app_name - 						vishal_tictactoe
+app_alias - 					vishaltictactoe
+app_author_name - 				My Company
+app_author_organizational - 	My Company
+app_author_organization - 		My Company
+app_author_locality - 			My Company
+app_author_state - 				Delhi
+app_author_country - 			India
+app_password - 					xVt4e9vMDbhL
+app_versionName - 				versionName "1.0"
+app_versionCode - 				100
+
+---------------------------------------------------
+The certification was created by WebIntoApp.com at
+the Thursday 26th of February 2026 07:52:02 AM
+
+https://webintoapp.com
+---------------------------------------------------
+
